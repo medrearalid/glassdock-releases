@@ -1,148 +1,169 @@
 <div align="center">
 
-<img src="docs/glassdock-icon.png" width="88" alt="glassdock simgesi">
+# glassdock artık Glassmode
 
-# glassdock
+**glassdock'un yeni adı Glassmode. Yeni evi [glassmode.app](https://glassmode.app/tr/).**
 
-Windows 11 için cam bir dock. Görev çubuğunun yerine geçer, Başlat menüsünü yeniler, masaüstüne hareket katar.
+<a href="https://glassmode.app/tr/download"><img src="https://img.shields.io/badge/GLASSMODE'U%20%C4%B0ND%C4%B0R-glassmode.app-0A84FF?style=for-the-badge&logo=windows11&logoColor=white" alt="Glassmode'u indir" height="36"></a>
 
-Kendi duvar kâğıdı motoruyla gelir. Videoyu ekranına göre bir kez hazırlar, ekran kartında oynatır ve dock'tan ayrı çalıştırır. Bir pencere üstünü kapatınca durur, oyun açılınca belleği bırakır.
-
-<a href="https://github.com/medrearalid/glassdock-releases/releases/latest"><img src="https://img.shields.io/github/v/release/medrearalid/glassdock-releases?style=for-the-badge&label=GLASSDOCK%27U%20%C4%B0ND%C4%B0R&color=0A84FF&logo=windows11&logoColor=white" alt="glassdock'u indir" height="36"></a>
-
-<sub>[Neler yeni](https://github.com/medrearalid/glassdock-releases/releases/latest) · [Kurulum](#kurulum) · [Gizlilik](#gizlilik) · [SSS](#sss)</sub>
-
-<br>
-
-<img src="docs/hero-black.webp" alt="glassdock, masaüstünün altında" width="100%">
+<sub>[Ne oldu?](#ne-oldu) · [Kendiliğinden geçiş](#kendiliğinden-geçiş) · [Ücretsiz lisans](#glassdock-kullanıcılarına-ücretsiz-lisans) · [SSS](#sss) · [English](#english)</sub>
 
 </div>
 
 <br>
 
-## Başlat ve arama
+## Ne oldu?
 
-Win tuşuna bas ve yazmaya başla. Uygulamalar, Windows'un bütün ayarları ve dosyaların tek listede gelir, en iyi eşleşme en üstte durur. Arama internete çıkmaz, reklam ya da web sonucu göstermez.
+glassdock'u aylardır bu depodan ücretsiz yayınlıyorduk. Kullandığın, hata bildirdiğin ve fikir verdiğin için teşekkürler. Bu kadar ilerlemesini sağlayan sizdiniz.
 
-Yazım hatalarını ve baş harfleri anlar. "vsc" yazınca Visual Studio Code bulunur. Ayarlar ana sayfaya değil doğrudan aradığın ayara açılır. Bu Bilgisayar ve Geri Dönüşüm Kutusu da burada, masaüstün boş kalabilir.
+Dock büyüdükçe arkasındaki iş de büyüdü. Onu düzgün sürdürebilmek için bir ad, bir ev ve bir gelir modeli gerekiyordu. 9 Aralık 2026'da glassdock, **Glassmode** adıyla 1.0 sürümüne geçti:
 
-<p align="center">
-  <img src="docs/start.webp" width="49%" alt="Başlat paneli ve arama">
-  <img src="docs/search-results.webp" width="49%" alt="Kategorilere ayrılmış arama sonuçları">
-</p>
+- Yeni sürümler artık [glassmode.app](https://glassmode.app/tr/) adresinden yayınlanıyor. Bu depoya yeni sürüm gelmeyecek.
+- Glassmode ücretli. Tek seferlik satın alınıyor, abonelik yok. Bir anahtar aynı anda bir bilgisayarda çalışır.
+- Bugüne kadar glassdock kullananlar için ücretsiz lisans hakkı var. Ayrıntısı [aşağıda](#glassdock-kullanıcılarına-ücretsiz-lisans).
 
-Windows'un kendi Başlat menüsünü özlersen Ayarlar › Başlat'tan tek dokunuşla geri getirebilirsin.
+1.0 ile neler geldiğini [sürüm notlarında](https://glassmode.app/tr/changelog) bulabilirsin. Kısaca: İngilizce arayüz, masaüstünde kelime kelime akan şarkı sözleri, yenilenen ayarlar, iki yeni canlı duvar kâğıdı ve imzalı güncellemeler.
 
-## Canlı duvar kâğıdı
+## Kendiliğinden geçiş
 
-Bir videoyu ya da hareketli sahneyi duvar kâğıdı yap. Eklediğin video ekranına göre küçültülür, böylece hem az yer kaplar hem de ekran kartını yormaz. Pencereler üstünü kapatınca, oyunda ve pilde kendini uyutur. Dock'un camı bu hareketi arkasından yansıtır.
+Bu depodaki **v1.0.0** sürümü bir köprü. glassdock 0.9 güncellemeleri burada aradığı için Glassmode 1.0.0'ı buraya bir kez koyduk.
 
-<p align="center"><img src="docs/live-wallpaper-red.webp" width="100%" alt="Hareketli duvar kâğıdı ve önünde dock"></p>
+**Otomatik güncelleme açıksa bir şey yapmana gerek yok.** glassdock açıldıktan bir dakika sonra, sonra da günde bir kez güncelleme arar. Glassmode'u bulunca indirir, SHA-256 ile doğrular ve sessizce kurar. Sonra şunlar olur:
 
-Henüz beta. Ayarlar › Duvar kağıdı sekmesinden açılıyor.
+1. Eski glassdock kapanır, yerine Glassmode açılır.
+2. Ayarların, dock düzenin, duvar kâğıtların ve müzik girişlerin `%APPDATA%\glassdock` klasöründen `%APPDATA%\Glassmode` klasörüne kopyalanır.
+3. Başlangıçta açılma ayarın olduğu gibi Glassmode'a geçer.
+4. Eski program klasörü silinir. Başlat menüsünde artık Glassmode görünür.
+5. Glassmode ilk açıldığında lisans penceresi gelir. Bundan sonraki güncellemeleri glassmode.app'ten imzalı olarak kendisi kurar.
 
-## Her duvar kâğıdında yerinde
+**Otomatik güncellemeyi kapattıysan** dock'a sağ tıkla ve **Güncellemeleri denetle**'yi seç. Ya da ayarlardan otomatik güncellemeyi aç. Geçiş aynı şekilde olur.
 
-Cam, arkasındaki renkleri alır. Kenarlarında ışık mercek gibi kırılır.
+İstersen Glassmode'u doğrudan [glassmode.app/tr/download](https://glassmode.app/tr/download) adresinden de kurabilirsin. Kurulum glassdock'u bulup aynı geçişi yapar.
 
-<p align="center">
-  <img src="docs/dock-on-purple.png" alt="Mor duvar kâğıdı üstünde dock" width="90%"><br>
-  <img src="docs/dock-on-obsidian.png" alt="Koyu duvar kâğıdı üstünde dock" width="90%"><br>
-  <img src="docs/dock-on-opal.png" alt="Renkli duvar kâğıdı üstünde dock" width="90%"><br>
-  <img src="docs/dock-on-pearl.png" alt="Açık duvar kâğıdı üstünde dock" width="90%"><br>
-  <img src="docs/dock-on-red.png" alt="Kırmızı duvar kâğıdı üstünde dock" width="90%">
-</p>
+## glassdock kullanıcılarına ücretsiz lisans
 
-## Müzik
+glassdock'u 1.0'dan önce kurduysan Glassmode ilk açılışta seni "Glassmode'a hoş geldin" penceresiyle karşılar. Lisansın bizden:
 
-Çalan şarkı dock'ta görünür. Üstüne tıklayınca açılan panelde sıradakiler, çalma listeleri ve şarkıyla birlikte akan sözler var. Spotify, YouTube Music ve tarayıcıda çalanlarla çalışır.
+1. **Ücretsiz lisansımı al** düğmesine bas. Tarayıcın açılır.
+2. Yalnızca e-posta adresini yaz.
+3. Anahtarın uygulamaya kendiliğinden gelir ve Glassmode etkinleşir.
 
-<p align="center"><img src="docs/music-panel.webp" width="34%" alt="Müzik paneli"></p>
+Bilmen gerekenler:
 
-## Gerisi
+- **Glassmode'u ilk açtığın andan itibaren 14 günün var.** Talepler en geç 9 Ocak 2027'de kapanıyor, hangisi önce gelirse.
+- **Ücretsiz lisans ilk 50 talep için.** Erken davranmanda fayda var.
+- Hak, glassdock'un bu bilgisayarda 1.0'dan önce kurulmuş olmasına bağlı. Glassmode bunu kendisi anlar, senin bir şey göstermen gerekmez.
 
-- **Uygulamalar ve klasörler.** Görev çubuğu sabitlerin kendiliğinden gelir. Açık pencerelerin canlı önizlemesi, sürükle bırak klasörler ve okunmamış mesaj rozetleri var.
-- **Widget'lar.** Saat ve hava durumu, takvim, sistem kartı, yapay zekâ kullanım limitleri ve tepsi simgeleri. Her birinin üç boyutu var, üst üste de yığılabilir.
-- **Bildirimler.** Windows bildirimleri dock'un kendi kartlarıyla gelir ve tepsideki zilde toplanır. Türkçe yazılan hatırlatıcılar da burada.
-- **Akıllı gizlenme.** Bir pencere altına gelince kenara çekilir, imleç kenara gelince döner. Oyunda tamamen kaybolur.
-- **Güncellemeler.** Günde bir kez bakar, yeni sürümü doğrulayıp sessizce kurar.
+Pencereyi kapattıysan dert etme. Dock kaç gün kaldığını hatırlatır, hatırlatmaya tıklayınca pencere geri gelir.
 
-## Kurulum
+## Bu depoda ne kaldı?
 
-1. [Son sürümün sayfasından](https://github.com/medrearalid/glassdock-releases/releases/latest) `glassdock-x.y.z-setup.exe` dosyasını indir.
-2. Çalıştır. Yönetici izni istemez.
-3. Dock ekranın altında açılır. Ayarlar için dock'a sağ tıkla.
+- **v1.0.0**: 0.9 kullanıcılarını Glassmode'a taşıyan köprü sürümü.
+- **wallpapers**: Glassmode'un hazır canlı duvar kâğıtları buradan iner, o yüzden yerinde kalıyor.
+- **wallpapers/** klasörü: glassdock için hazırladığımız üç sabit duvar kâğıdı. Hâlâ indirebilirsin.
 
-Sonrasında glassdock kendini güncel tutar.
-
-<details>
-<summary><b>"Windows bilgisayarınızı korudu" uyarısı çıkarsa</b></summary>
-
-<br>
-
-Kurulum dosyası henüz imzalı olmadığı için SmartScreen uyarabilir. Ek bilgi › Yine de çalıştır ile devam edebilirsin. İstersen dosyayı sürümün yanındaki `.sha256` ile karşılaştır.
-
-```powershell
-Get-FileHash .\glassdock-x.y.z-setup.exe -Algorithm SHA256
-```
-
-</details>
-
-Windows 11, 64 bit gerekir. Kurulum dosyası yaklaşık 5 MB.
-
-## Gizlilik
-
-glassdock hesap istemez, telemetri göndermez. Arama ve Başlat paneli tamamen bilgisayarında çalışır. İnternete yalnızca açtığın özellikler için çıkar.
-
-| Özellik | Bağlandığı yer |
-|:--|:--|
-| Hava durumu | Open-Meteo |
-| Takvim | Eklediğin iCal adresleri |
-| Şarkı sözleri | LRCLIB, lyrics.ovh, NetEase |
-| Spotify | Bağlarsan yalnızca Spotify |
-| Yapay zekâ kullanımı | Bilgisayarındaki Claude, ChatGPT ya da Gemini girişinle ilgili sağlayıcı |
-| Güncelleme | GitHub |
-
-Ayarların `%APPDATA%\glassdock` klasöründe durur.
-
-## Duvar kâğıtları
-
-glassdock için hazırladığımız üç duvar kâğıdı, hepsi 1672×941. Görsele tıkla ve açılan sayfadan indir. Hepsini birden almak için Code › Download ZIP.
-
-| | | |
-|:-:|:-:|:-:|
-| [<img src="wallpapers/previews/obsidian-void-grain.jpg" alt="Obsidian Void Grain">](wallpapers/obsidian-void-grain.png)<br><sub><b>Obsidian Void</b></sub> | [<img src="wallpapers/previews/pearl-void-grain.jpg" alt="Pearl Void Grain">](wallpapers/pearl-void-grain.png)<br><sub><b>Pearl Void</b></sub> | [<img src="wallpapers/previews/cosmic-opal.jpg" alt="Cosmic Opal">](wallpapers/cosmic-opal.png)<br><sub><b>Cosmic Opal</b></sub> |
+Eski 0.9 ve öncesi sürümleri kaldırdık. Artık güncelleme almayacaklardı ve yeni kurulumların doğrudan Glassmode'a gitmesini istedik.
 
 ## SSS
 
 <details>
-<summary><b>Windows görev çubuğuna ne oluyor?</b></summary>
+<summary><b>Glassmode'a geçmek istemiyorum. Ne olur?</b></summary>
 <br>
-glassdock açıkken görev çubuğu gizlenir. Dock kapanınca ya da kaldırılınca olduğu gibi geri gelir.
+glassdock 0.9'u otomatik güncellemesi kapalı olarak kullanmaya devam edebilirsin. Ama artık güncelleme ya da düzeltme almayacak.
 </details>
 
 <details>
-<summary><b>Oyunlarda performansı etkiler mi?</b></summary>
+<summary><b>Geçişten sonra glassdock klasörünü silebilir miyim?</b></summary>
 <br>
-Tam ekran oyunda dock ve duvar kâğıdı durur, güncellemeler oyun bitene kadar bekler. Eski bilgisayarlarda performans modu animasyonları kapatır.
+Evet. Glassmode her şeyi kendi klasörüne kopyalar. Bir süre sorunsuz kullandıktan sonra <code>%APPDATA%\glassdock</code> klasörünü silebilirsin.
 </details>
 
 <details>
-<summary><b>Win tuşu bazen Windows Başlat'ı açıyor</b></summary>
+<summary><b>Glassmode internete neden bağlanıyor?</b></summary>
 <br>
-Oyun sırasında ve yönetici olarak çalışan bir pencere öndeyken Windows kendi menüsünü açar. Bu Windows'un bir sınırı.
+Lisansını ara sıra doğrulamak ve güncellemeleri indirmek için. İnternetsiz 30 gün çalışır. Hesap istemez, telemetri göndermez. Arama ve Başlat paneli tamamen bilgisayarında çalışır.
 </details>
 
 <details>
-<summary><b>Nasıl kaldırırım?</b></summary>
+<summary><b>Yeni bilgisayara geçince lisansım ne olur?</b></summary>
 <br>
-Ayarlar › Uygulamalar › Yüklü uygulamalar › glassdock › Kaldır. Ayarları da silmek istersen <code>%APPDATA%\glassdock</code> klasörünü sil.
+Lisansını yeni bilgisayarına kendin taşırsın, yılda iki kez. Eski bilgisayara erişmen gerekmez.
 </details>
 
-## Geri bildirim
+<details>
+<summary><b>Hata bildirmek ya da fikir vermek istiyorum</b></summary>
+<br>
+<a href="https://glassmode.app/tr/feedback">glassmode.app/tr/feedback</a> sayfasını kullan. Bu depoya açılan issue'lar artık takip edilmiyor.
+</details>
 
-Hata ya da öneri için bir [issue aç](https://github.com/medrearalid/glassdock-releases/issues). Ekran görüntüsü eklersen daha çabuk çözeriz.
+<br>
 
-## Lisans
+---
 
-© 2026 Guney. Tüm hakları saklıdır. glassdock ücretsizdir ama açık kaynak değildir. Kendi bilgisayarında kullanabilir, duvar kâğıtlarını arka plan yapabilirsin. Yeniden dağıtmak, değiştirmek ya da satmak yazılı izne bağlı. Ayrıntılar [LICENSE](LICENSE) dosyasında.
+<br>
+
+## English
+
+### glassdock is now Glassmode
+
+glassdock has a new name, **Glassmode**, and a new home at [glassmode.app](https://glassmode.app). Thank you for using it, reporting bugs and sharing ideas. You got it this far.
+
+On 9 December 2026 glassdock became Glassmode 1.0:
+
+- New versions are published on [glassmode.app](https://glassmode.app). Nothing new will be released here.
+- Glassmode is paid. It's a one-time purchase with no subscription. A key runs on one computer at a time.
+- If you've been using glassdock, you can get a free license. See below.
+
+What's new in 1.0 is in the [changelog](https://glassmode.app/changelog): an English interface, word-by-word lyrics on your desktop, redesigned settings, two new live wallpapers and signed updates.
+
+### Moving over happens on its own
+
+The **v1.0.0** release here is a bridge. glassdock 0.9 looks for updates in this repo, so Glassmode 1.0.0 sits here once.
+
+**If auto-update is on, you don't need to do anything.** glassdock checks a minute after it starts, then once a day. It finds Glassmode, checks its SHA-256 and installs it quietly. Then:
+
+1. glassdock closes and Glassmode opens in its place.
+2. Your settings, dock layout, wallpapers and music sign-ins are copied from `%APPDATA%\glassdock` to `%APPDATA%\Glassmode`.
+3. Your start-with-Windows choice carries over.
+4. The old program folder is removed and the Start menu shows Glassmode.
+5. On first launch, Glassmode shows its license window. From then on it installs signed updates from glassmode.app by itself.
+
+**If you turned auto-update off**, right-click the dock and choose **Güncellemeleri denetle** (glassdock 0.9 is Turkish only, this is its Check for updates). Or turn auto-update back on in settings. The same move happens.
+
+You can also install Glassmode straight from [glassmode.app/download](https://glassmode.app/download). The installer finds glassdock and moves you over the same way.
+
+### A free license for glassdock users
+
+If you installed glassdock before 1.0, Glassmode greets you with a welcome window on first launch. Your license is on us:
+
+1. Press **Get my free license**. Your browser opens.
+2. Enter just your email address.
+3. Your key arrives in the app on its own and Glassmode activates.
+
+Good to know:
+
+- **You have 14 days from the first time Glassmode opens.** Claims close on 9 January 2027 at the latest, whichever comes first.
+- **The free license is for the first 50 claims.** Don't wait too long.
+- Eligibility comes from glassdock having been installed on this computer before 1.0. Glassmode checks this itself, so there's nothing to prove.
+
+Closed the window? No problem. The dock reminds you how many days are left, and clicking the reminder brings the window back.
+
+### What's left in this repo
+
+- **v1.0.0**: the bridge that moves 0.9 users to Glassmode.
+- **wallpapers**: Glassmode downloads its sample live wallpapers from this release, so it stays.
+- The **wallpapers/** folder: three still wallpapers made for glassdock, still free to download.
+
+Releases 0.9 and older were removed. They would never get another update, and new installs should go straight to Glassmode.
+
+### Questions
+
+- **I don't want to switch.** Keep using glassdock 0.9 with auto-update off. It won't get updates or fixes anymore.
+- **Can I delete the glassdock folder afterwards?** Yes. Glassmode copies everything to its own folder. Once things look right, delete `%APPDATA%\glassdock`.
+- **Why does Glassmode go online?** To check your license now and then and to download updates. It works offline for 30 days. No account, no telemetry. Search and the Start panel run entirely on your computer.
+- **What happens when I get a new computer?** Move your license yourself, twice a year, without needing the old computer.
+- **Bugs and ideas:** use [glassmode.app/feedback](https://glassmode.app/feedback). Issues in this repo are no longer watched.
+
+<br>
+
+<sub>© 2026 Guney. The files in this repo are covered by [LICENSE](LICENSE). Glassmode itself has its own license terms at [glassmode.app](https://glassmode.app).</sub>
